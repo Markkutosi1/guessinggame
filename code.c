@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    // Each array represents one of the 5 cards from your image
+    // Each array represents one of the 5 cards 
     int card1[] = {1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31};
     int card2[] = {2, 3, 6, 7, 10, 11, 14, 15, 18, 19, 22, 23, 26, 27, 30, 31};
     int card3[] = {4, 5, 6, 7, 12, 13, 14, 15, 20, 21, 22, 23, 28, 29, 30, 31};
@@ -18,7 +18,7 @@ int main() {
     for (int i = 0; i < 5; i++) {
         printf("--- CARD %d ---\n", i + 1);
         
-        // Print the numbers in a 4x4 grid like the image
+        // Print the numbers in a 4x4 grid 
         for (int j = 0; j < 16; j++) {
             printf("%d\t", cards[i][j]);
             if ((j + 1) % 4 == 0) {
@@ -43,4 +43,5 @@ int main() {
     printf("------------------------------\n");
 
     return 0;
+
 }
